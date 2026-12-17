@@ -1,0 +1,16 @@
+{
+  "name": "Sample",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "forwardPorts": [],
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  },
+  "postCreateCommand": "grep -qxF 'export PS1=\"$ \"' ~/.bashrc || echo 'export PS1=\"$ \"' >> ~/.bashrc;"
+}
