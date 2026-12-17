@@ -8,6 +8,7 @@ bin
 lib
 lib64
 include
+.venv
 
 # macOS
 .DS_Store
