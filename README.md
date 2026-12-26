@@ -2,6 +2,8 @@
 
 Polyglot Notebooksの代わりを考えるために作成したリポジトリです。
 
+## Overview
+
 Polyglot Notebooksを使わずに、Jupyter Notebook上でC#を動かす方法を試しています。Pythonカーネルの上でIPythonのセルマジックを定義し、セルに書いたC#のコードをそのまま`dotnet run`に渡して実行するという仕組みです。.NET SDKのファイルベースアプリ実行を使うため、プロジェクトファイルを用意せずにC#のコードだけで動かせます。
 
 ## 仕組み
